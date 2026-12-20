@@ -8,7 +8,7 @@ macOS 14+ · Apple Silicon and Intel · [Release notes](https://github.com/Tande
 
 ![Ghost showing a Zoom conversation about a museum tour on the left and a suggested answer about the launch date on the right](assets/ghost-meeting-assistant.jpg)
 
-Ghost is free to use with your own AI account. **English is the default interface.** Switch to Ukrainian under **Settings → Language** or **… → Language** on the panel.
+Ghost is free to use with your own AI account. **English is the default interface.** Choose **… → Switch to Ukrainian** on the panel or change the interface language in **Settings**.
 
 ## Quick start
 
@@ -18,13 +18,15 @@ Ghost is free to use with your own AI account. **English is the default interfac
 2. In **Setup**, connect Claude through Claude Code CLI, ChatGPT through Codex CLI, or an Anthropic API key. Follow the permission prompts and open the panel from the bottom left.
 3. Turn on captions in Zoom, Google Meet, Microsoft Teams, or Slack. Click a speaker's words in **Conversation** (**Chat** on small panels) to draft a reply. Click again to regenerate. **Translate** adds a translation under each line.
 
-**⌥L** toggles automatic Q&A. **Ask** lets you type a question. Choose **… → Hide in menu bar** to hide the panel and **⌥Space** to bring it back.
+Switch between **Conversation**, **Answers**, and **Prompter** without changing **Auto hints**. With hints off, you can still click a line or use **Ask** to type a question. **⌥L** switches the view and automatic hints together.
 
-**Collapse the panel** with the arrows in the upper right. Drag the little ghost to move it, double-click to reopen or right-click for controls. A red dot means recording is still on.
+Open **…** to jump to **Answer settings**, **Audio & speech**, **Call history**, or **Panel settings**. Choose **Hide panel in menu bar** to put Ghost away. **⌥Space** brings it back.
+
+**Collapse the panel** with the arrows in the upper right. Drag the little ghost to move it, double-click to reopen or right-click for controls. During a recording, the collapsed panel shows the elapsed time, audio status and a red stop button.
 
 ## Give each meeting its own context
 
-Add shared files to a project or connect a folder of Markdown notes, such as an Obsidian vault. In **Preparation**, give each demo, interview, or client call its own talking points, questions, and script. Rehearse in **Practice**.
+Add shared files to a project or connect a folder of Markdown notes, such as an Obsidian vault. In **Preparation**, give each demo, interview, or client call its own talking points, questions, and script. Check **Auto hints on launch** before starting. In **Practice**, stop dictation without ending the session and retry a question after feedback.
 
 After the call, search the transcript or review the summary and answers in **Call history**.
 
@@ -32,7 +34,7 @@ After the call, search the transcript or review the summary and answers in **Cal
 
 ![The current slide's speaker notes appear in the center, with the previous and next lines dimmed](assets/ghost-teleprompter.jpg)
 
-Save the [three-slide sample](examples/gallery-walk.md) with GitHub's **Download raw file** button. Drag it into **Preparation** and choose **Start teleprompter**. Press **⌥→** or **⌥←** to move through the script. **⌥T** switches between the prompter and the conversation.
+Save the [three-slide sample](examples/gallery-walk.md) with GitHub's **Download raw file** button. Drag it into **Preparation** and choose **Start presentation**. Press **⌥→** or **⌥←** to move through the script. **⌥T** switches between the prompter and the conversation.
 
 For your own talk, use a `.md` or `.txt` file with headings like `## Slide 1. Opening`. Match the headings to your slide titles so Ghost can follow the deck.
 
@@ -49,7 +51,7 @@ In **Setup**, allow Accessibility for captions and Screen & System Audio Recordi
 
 ## Privacy and costs
 
-With an Anthropic API key, **paid automatic web search is on by default**. For the current conversation, open **Answers** and turn off **Automatic web search**.
+With an Anthropic API key, **paid automatic web search is on by default**. Open **… → Answer settings** to turn off **Paid auto-search for this conversation** or **Allow paid search on new calls**. The first choice applies to the current conversation, the second to future calls. Switching tabs does not start a search.
 
 <details>
 <summary>What stays on your Mac, what gets sent, and screen sharing</summary>

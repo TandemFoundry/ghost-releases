@@ -18,7 +18,9 @@ Ghost is free to use with your own AI account. **English is the default interfac
 2. In **Setup**, connect Claude through Claude Code CLI, ChatGPT through Codex CLI, or an Anthropic API key. Follow the permission prompts and open the panel from the bottom left.
 3. Turn on captions in Zoom, Google Meet, Microsoft Teams, or Slack. Click a speaker's words in **Conversation** (**Chat** on small panels) to draft a reply. Click again to regenerate. **Translate** adds a translation under each line.
 
-Switch between **Conversation**, **Answers**, and **Prompter** without changing **Auto hints**. With hints off, you can still click a line or use **Ask** to type a question. **⌥L** switches the view and automatic hints together.
+Choose **Answers** to turn on **Auto hints**. Ghost checks the last 30 seconds for questions it hasn't handled yet, then drafts replies to new questions. Choose **Conversation** to turn hints off. Click a line or use **Ask** for an extra reply at any time. **⌥L** switches the view and automatic hints together.
+
+The panel shows the source of the live transcript. For example, **Zoom captions** means Ghost is reading captions from Zoom. Open the recording menu to see which audio tracks Ghost saves separately and which speech recognizer is active.
 
 Open **…** to jump to **Answer settings**, **Audio & speech**, **Call history**, or **Panel settings**. Choose **Hide panel in menu bar** to put Ghost away. **⌥Space** brings it back.
 
@@ -51,7 +53,7 @@ In **Setup**, allow Accessibility for captions and Screen & System Audio Recordi
 
 ## Privacy and costs
 
-With an Anthropic API key, **paid automatic web search is on by default**. Open **… → Answer settings** to turn off **Paid auto-search for this conversation** or **Allow paid search on new calls**. The first choice applies to the current conversation, the second to future calls. Switching tabs does not start a search.
+With an Anthropic API key, **paid automatic web search is on by default**. Open **… → Answer settings** to turn off **Paid auto-search for this conversation** or **Allow paid search on new calls**. The first choice applies to the current conversation, the second to future calls. Choosing **Answers** can trigger API requests for recent questions. Your search settings still apply.
 
 <details>
 <summary>What stays on your Mac, what gets sent, and screen sharing</summary>
